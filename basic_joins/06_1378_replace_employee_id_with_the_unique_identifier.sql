@@ -1,0 +1,1 @@
+SELECT unique_id, name FROM Employees LEFT JOIN EmployeeUni ON Employees.id = EmployeeUni.id;
